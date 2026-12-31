@@ -4,17 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GameHub 下载 · 本地自带服务器的游戏库</title>
-<meta name="description" content="GameHub 官方下载：Android APK 与 Windows EXE，内置服务器，安装即用，数据保存在本机。">
+<meta name="description" content="GameHub 官方下载：Android APK 与 Windows EXE，内置服务器，安装即用，数据保存在本机。支持 Pages 一键部署静态网页。">
 <style>
   :root{
-    --brown:#6F4E37;
-    --brown-dark:#5a3e2c;
-    --brown-soft:#f3ece6;
-    --bg:#faf8f6;
+    --ink:#111113;
+    --ink-2:#000000;
+    --soft:#eeeeF0;
+    --bg:#f7f7f8;
     --card:#ffffff;
-    --line:#e7e0da;
-    --text:#241c17;
-    --muted:#7a6e66;
+    --line:#e4e4e7;
+    --text:#18181b;
+    --muted:#6b6b73;
+    --link:#0a66c2;
     --radius:14px;
   }
   *{box-sizing:border-box}
@@ -26,19 +27,16 @@
     line-height:1.6;
     -webkit-font-smoothing:antialiased;
   }
-  a{color:var(--brown);text-decoration:none}
+  a{color:var(--link);text-decoration:none}
   a:hover{text-decoration:underline}
   .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 
-  header.site{
-    border-bottom:1px solid var(--line);
-    background:#fff;
-  }
+  header.site{border-bottom:1px solid var(--line);background:#fff}
   .nav{display:flex;align-items:center;justify-content:space-between;height:60px}
   .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px;color:var(--text)}
   .brand:hover{text-decoration:none}
   .mark{
-    width:34px;height:34px;border-radius:9px;background:var(--brown);
+    width:34px;height:34px;border-radius:9px;background:#000;
     display:flex;flex-direction:column;align-items:center;justify-content:center;
     color:#fff;line-height:1;flex:none;
   }
@@ -46,33 +44,33 @@
   .mark span{font-size:5.5px;letter-spacing:.4px;margin-top:1px;font-weight:500}
   .nav-links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
   .nav-links a{color:var(--muted)}
-  .nav-links a:hover{color:var(--brown);text-decoration:none}
+  .nav-links a:hover{color:var(--ink);text-decoration:none}
 
   .hero{padding:64px 0 36px;text-align:center}
   .hero .mark-lg{
-    width:88px;height:88px;border-radius:22px;background:var(--brown);
+    width:88px;height:88px;border-radius:22px;background:#000;
     display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
     color:#fff;margin-bottom:22px;
   }
   .hero .mark-lg b{font-size:52px;font-weight:800;letter-spacing:-2px;line-height:1}
   .hero .mark-lg span{font-size:11px;letter-spacing:1px;margin-top:5px;opacity:.92}
   .badge{
-    display:inline-block;font-size:12.5px;color:var(--brown);background:var(--brown-soft);
-    border:1px solid #e3d5c9;border-radius:999px;padding:3px 12px;margin-bottom:16px;font-weight:600;
+    display:inline-block;font-size:12.5px;color:var(--ink);background:var(--soft);
+    border:1px solid #dcdce0;border-radius:999px;padding:3px 12px;margin-bottom:16px;font-weight:600;
   }
   h1{font-size:38px;line-height:1.25;margin:0 0 14px;letter-spacing:-.5px}
-  .hero p.lead{font-size:17px;color:var(--muted);max-width:620px;margin:0 auto 28px}
+  .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0 auto 28px}
   .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
   .btn{
     display:inline-flex;align-items:center;gap:9px;
     padding:13px 26px;border-radius:11px;font-size:15.5px;font-weight:700;
     border:1px solid transparent;cursor:pointer;transition:background .15s,border-color .15s;
   }
-  .btn-primary{background:var(--brown);color:#fff}
-  .btn-primary:hover{background:var(--brown-dark);text-decoration:none}
-  .btn-ghost{background:#fff;color:var(--brown);border-color:var(--line)}
-  .btn-ghost:hover{border-color:var(--brown);text-decoration:none}
-  .btn .os{font-size:12px;font-weight:500;opacity:.8}
+  .btn-primary{background:var(--ink);color:#fff}
+  .btn-primary:hover{background:var(--ink-2);text-decoration:none}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--ink);text-decoration:none}
+  .btn .os{font-size:12px;font-weight:500;opacity:.75}
   .hero-meta{margin-top:18px;font-size:13px;color:var(--muted)}
 
   section{padding:30px 0}
@@ -85,13 +83,13 @@
   }
   .card-head{display:flex;align-items:center;gap:13px;margin-bottom:6px}
   .os-ico{
-    width:44px;height:44px;border-radius:11px;background:var(--brown-soft);color:var(--brown);
+    width:44px;height:44px;border-radius:11px;background:var(--soft);color:var(--ink);
     display:flex;align-items:center;justify-content:center;flex:none;
   }
   .os-ico svg{width:24px;height:24px;fill:currentColor}
   .card h3{margin:0;font-size:19px}
   .card .sub{font-size:13px;color:var(--muted);margin:2px 0 16px}
-  .card ul{margin:0 0 18px;padding-left:18px;font-size:14px;color:#4d433c}
+  .card ul{margin:0 0 18px;padding-left:18px;font-size:14px;color:#3f3f46}
   .card li{margin:6px 0}
   .card .download{margin-top:auto}
   .btn-block{width:100%;justify-content:center}
@@ -102,14 +100,19 @@
   .filemeta code{
     display:block;margin-top:6px;font-size:11px;word-break:break-all;
     background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px 9px;
-    color:#5d534b;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    color:#3f3f46;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   }
 
-  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  @media(max-width:720px){.features{grid-template-columns:1fr 1fr}}
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:720px){.features{grid-template-columns:1fr}}
   .feat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
   .feat h4{margin:0 0 6px;font-size:14.5px}
   .feat p{margin:0;font-size:13px;color:var(--muted);line-height:1.55}
+
+  .trust{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:8px 26px 20px}
+  .trust ul{margin:10px 0;padding-left:20px;font-size:14px;color:#3f3f46}
+  .trust li{margin:9px 0}
+  .trust code{background:var(--soft);padding:1px 6px;border-radius:5px;font-size:12.5px;word-break:break-all}
 
   details.faq{
     background:#fff;border:1px solid var(--line);border-radius:11px;
@@ -117,10 +120,10 @@
   }
   details.faq summary{cursor:pointer;font-weight:600;font-size:14.5px;list-style:none}
   details.faq summary::-webkit-details-marker{display:none}
-  details.faq summary::before{content:"+ ";color:var(--brown);font-weight:800}
+  details.faq summary::before{content:"+ ";color:var(--ink);font-weight:800}
   details.faq[open] summary::before{content:"– "}
-  details.faq .a{margin-top:10px;font-size:13.5px;color:#4d433c}
-  details.faq code{background:var(--brown-soft);padding:1px 6px;border-radius:5px;font-size:12.5px}
+  details.faq .a{margin-top:10px;font-size:13.5px;color:#3f3f46}
+  details.faq code{background:var(--soft);padding:1px 6px;border-radius:5px;font-size:12.5px}
 
   footer{
     border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;
@@ -138,6 +141,7 @@
     </a>
     <nav class="nav-links">
       <a href="#download">下载</a>
+      <a href="#trust">源码与校验</a>
       <a href="#help">安装帮助</a>
       <a href="https://gitee.com/tot130/oh">源码（Gitee）</a>
     </nav>
@@ -148,14 +152,14 @@
 
   <section class="hero">
     <div class="mark-lg"><b>G</b><span>Game hub</span></div>
-    <div><span class="badge">安装包 v2.11.4 · 首次启动自动热更新</span></div>
+    <div><span class="badge">安装包 v2.11.9 · 首次启动自动热更新</span></div>
     <h1>GameHub 本地版<br>自带服务器，装上就能用</h1>
-    <p class="lead">Android APK 与 Windows EXE 均已内置运行环境和服务端，无需另装 Node、无需配置数据库。账号、游戏与存档全部保存在你自己的设备上；已支持热更新，后续更新重开应用即可，无需重新下载安装包。</p>
+    <p class="lead">Android APK 与 Windows EXE 均内置运行环境和服务端，无需另装 Node、无需配置数据库。账号、游戏与存档全部保存在你自己的设备上；支持热更新，后续修复重开应用即可。v2.11.9 新增 <b>Pages</b>：把网页文件夹或公开仓库一键部署成可分享链接。</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.4/Gamehub_v2.11.4.apk">
+      <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.apk">
         下载 Android APK <span class="os">.apk · 20.8 MB</span>
       </a>
-      <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.4/Gamehub_v2.11.4.exe">
+      <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.exe">
         下载 Windows EXE <span class="os">.exe · 84.1 MB</span>
       </a>
     </div>
@@ -173,19 +177,19 @@
           </span>
           <div>
             <h3>Android</h3>
-            <div class="sub">Gamehub_v2.11.4.apk</div>
+            <div class="sub">Gamehub_v2.11.9.apk</div>
           </div>
         </div>
         <ul>
           <li>内置 Node 服务与 WebView，打开 App 即运行</li>
-          <li>数据保存在应用私有目录，支持上传游戏与头像</li>
+          <li>数据保存在应用私有目录，支持上传游戏、头像与 Pages</li>
           <li>仅支持 arm64 机型（近年绝大多数手机）</li>
         </ul>
         <div class="download">
-          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.4/Gamehub_v2.11.4.apk">下载 APK</a>
+          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.apk">下载 APK</a>
           <div class="filemeta">
-            大小 21,837,817 字节 · SHA-256
-            <code>44e4824ad6e4dc58847ae924125f311bde68a11cd459993f57693b20467f53a1</code>
+            大小 21,845,825 字节 · SHA-256
+            <code>fc0a0045777b2130546d7bc6f0e9d1ea389f79107abca9b4a4e461d3b3387e48</code>
           </div>
         </div>
       </div>
@@ -197,7 +201,7 @@
           </span>
           <div>
             <h3>Windows</h3>
-            <div class="sub">Gamehub_v2.11.4.exe</div>
+            <div class="sub">Gamehub_v2.11.9.exe</div>
           </div>
         </div>
         <ul>
@@ -206,10 +210,10 @@
           <li>关闭黑色控制台窗口即停止服务器</li>
         </ul>
         <div class="download">
-          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.4/Gamehub_v2.11.4.exe">下载 EXE</a>
+          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.exe">下载 EXE</a>
           <div class="filemeta">
-            大小 88,166,912 字节 · SHA-256
-            <code>20c00c52b303761d8259b815af1ffe3a32926877ab9beee5004d8089951d0de6</code>
+            大小 88,210,432 字节 · SHA-256
+            <code>c5011a3e047656a33efa6d5a42e2eb58910fb9a44a6a932f0041f1c5daf82b91</code>
           </div>
         </div>
       </div>
@@ -224,6 +228,21 @@
       <div class="feat"><h4>离线可用</h4><p>核心功能在本机回环地址运行，断网也能打开自己的游戏库。</p></div>
       <div class="feat"><h4>局域网访问</h4><p>手机、平板连同一 Wi-Fi，可用控制台显示的局域网地址访问。</p></div>
       <div class="feat"><h4>可备份迁移</h4><p>账号、上传文件与存档都在 data 目录，复制该目录即可备份。</p></div>
+      <div class="feat"><h4>Pages 部署</h4><p>在“我的 → Pages”选择网页文件夹或公开 Gitee/GitHub 仓库，生成 <code>/gameplay/用户名/ID/标题/</code> 链接，可一键同步到公网。</p></div>
+      <div class="feat"><h4>热更新</h4><p>服务端与网页修复通过启动时热更下发，通常无需重新下载安装包。</p></div>
+    </div>
+  </section>
+
+  <section id="trust">
+    <h2>开源、校验与签名现状</h2>
+    <div class="trust">
+      <ul>
+        <li><b>源码开放：</b>服务端、网页以及 APK/EXE 壳工程源码均在
+          <a href="https://gitee.com/tot130/oh">Gitee 仓库 tot130/oh</a>，采用 MIT License；壳源码位于 <code>shell/</code> 目录。</li>
+        <li><b>完整性校验：</b>每个 Release 附带 <code>SHA256SUMS.txt</code> 与 <code>BUILD-INFO.txt</code>，可对照本页哈希与构建信息；下载后可用 <code>certutil -hashfile Gamehub_v2.11.9.exe SHA256</code>（Windows）或 <code>sha256sum Gamehub_v2.11.9.apk</code> 核对。</li>
+        <li><b>自动构建：</b>壳工程提供 GitHub Actions 工作流（<code>.github/workflows/shell-build.yml</code>），可由公开源码复现构建。</li>
+        <li><b>代码签名：</b>当前 EXE/APK 尚未使用商业证书签名，Windows SmartScreen 可能提示“未知发布者”，Android 需允许安装未知来源应用；正在申请 SignPath 开源免费签名，签名版本发布后会在本页更新说明。</li>
+      </ul>
     </div>
   </section>
 
@@ -232,12 +251,17 @@
 
     <details class="faq">
       <summary>华为 / 荣耀手机安装时一直“正在查验”，“继续安装”是灰色？</summary>
-      <div class="a">这是系统联网安全查验。可稍等查验完成，或关闭网络后重新打开 APK 安装；并在“设置 → 安全 → 更多安全设置 → 安装外部来源应用”中允许当前应用（豆包 / 文件管理 / 浏览器）安装应用。若覆盖安装后桌面仍是旧图标，卸载旧版后重启手机再安装即可（卸载会清空应用内数据，如有存档请先备份）。</div>
+      <div class="a">这是系统联网安全查验。可稍等查验完成，或关闭网络后重新打开 APK 安装；并在“设置 → 安全 → 更多安全设置 → 安装外部来源应用”中允许当前应用（豆包 / 文件管理 / 浏览器）安装应用。若覆盖安装后桌面仍是旧图标，卸载旧版后重启手机再安装即可（卸载会清空应用内数据，如有存档请先备份）。v2.11.9 图标为纯黑底白字标。</div>
     </details>
 
     <details class="faq">
       <summary>Windows 弹出 SmartScreen“已保护你的电脑”？</summary>
-      <div class="a">安装包未购买商业代码签名证书，因此会出现未知发布者提示，属正常现象。点击“更多信息”→“仍要运行”。首次启动若出现防火墙提示，勾选“专用网络”并允许，局域网内其他设备才能访问；仅本机使用时点取消也不影响。</div>
+      <div class="a">当前安装包尚未进行商业代码签名，因此会出现未知发布者提示，属正常现象。可先按本页 SHA-256 核对文件完整且来自官方 Release，再点击“更多信息”→“仍要运行”。首次启动若出现防火墙提示，勾选“专用网络”并允许，局域网内其他设备才能访问；仅本机使用时点取消也不影响。</div>
+    </details>
+
+    <details class="faq">
+      <summary>Pages 部署的链接别人能访问吗？</summary>
+      <div class="a">本机部署的页面默认只能在本机和同一局域网内打开。若要分享到公网，需要在“我的 → Pages → 公网发布设置”填写公网服务地址与部署令牌（公网服务端需配置相同的 <code>PAGES_DEPLOY_TOKEN</code>），再点“发布到公网”。App 内上传的文件默认只保存在本机，不会自动同步到线上域名。</div>
     </details>
 
     <details class="faq">
@@ -260,8 +284,8 @@
 
 <footer>
   <div class="wrap">
-    GameHub 本地版 · 版本 v2.11.4 · 本页面为独立下载页，二进制与源码见
-    <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v2.11.4">Release 全部文件</a>
+    GameHub 本地版 · 版本 v2.11.9 · 本页面为独立下载页，二进制与源码见
+    <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v2.11.9">Release 全部文件</a>
     ·
     <a href="https://gitee.com/tot130/oh">Gitee 源码</a>
   </div>
