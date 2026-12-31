@@ -158,18 +158,18 @@
 
   <section class="hero">
     <div class="mark-lg"><b>G</b><span>Game hub</span></div>
-    <div><span class="badge">安装包 v2.11.9 · 首次启动自动热更新</span></div>
+    <div><span class="badge">安装包 v2.11.9 · 全架构通用 · 首次启动自动热更新</span></div>
     <h1>GameHub 本地版<br>自带服务器，装上就能用</h1>
     <p class="lead">Android APK 与 Windows EXE 均内置运行环境和服务端，无需另装 Node、无需配置数据库。账号、游戏与存档全部保存在你自己的设备上；支持热更新，后续修复重开应用即可。v2.11.9 新增 <b>Pages</b>：把网页文件夹或公开仓库一键部署成可分享链接。</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.apk">
-        下载 Android APK <span class="os">.apk · 20.8 MB</span>
+        下载 Android APK <span class="os">.apk · 62.8 MB</span>
       </a>
       <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.exe">
         下载 Windows EXE <span class="os">.exe · 84.1 MB</span>
       </a>
     </div>
-    <div class="hero-meta">支持 Android 7.0+（arm64）· Windows 10/11 64 位 · 首次注册账号即为管理员</div>
+    <div class="hero-meta">支持 Android 7.0+（64 位 / 32 位 ARM / x86_64）· Windows 10/11 64 位 · 首次注册账号即为管理员</div>
   </section>
 
   <section id="download">
@@ -189,14 +189,14 @@
         <ul>
           <li>内置 Node 服务与 WebView，打开 App 即运行</li>
           <li>数据保存在应用私有目录，支持上传游戏、头像与 Pages</li>
-          <li>仅支持 arm64 机型（近年绝大多数手机）</li>
+          <li>通用包覆盖 arm64、32 位 ARM 与 x86_64，新旧手机及模拟器均可安装</li>
         </ul>
         <div class="download">
           <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.apk">下载 APK</a>
           <div class="filemeta">
-            <span>21,845,825 字节 · 20.8 MB</span>
-            <button type="button" class="sha-chip" data-copy="fc0a0045777b2130546d7bc6f0e9d1ea389f79107abca9b4a4e461d3b3387e48" title="点击复制完整 SHA-256">
-              SHA256 <b>fc0a0045777b…b3387e48</b><span class="cp">复制</span>
+            <span>65,841,526 字节 · 62.8 MB · versionCode 7</span>
+            <button type="button" class="sha-chip" data-copy="08577bf1c926afcf2f04e297722be0e8f22e05e9c3888c42e5a8c87823aa7b25" title="点击复制完整 SHA-256">
+              SHA256 <b>08577bf1c926…23aa7b25</b><span class="cp">复制</span>
             </button>
           </div>
         </div>
@@ -289,7 +289,7 @@
 
     <details class="faq">
       <summary>APK 支持哪些手机？会支持 32 位 / 模拟器吗？</summary>
-      <div class="a">当前 APK 仅包含 arm64-v8a 原生库，支持 Android 7.0 及以上的主流真机；x86 模拟器和老旧 32 位设备暂不支持。Windows 版为 64 位（x64）。</div>
+      <div class="a">当前 APK 为通用包，包含 <code>arm64-v8a</code>、<code>armeabi-v7a</code>、<code>x86_64</code> 三套原生库，支持 Android 7.0 及以上的新旧真机与 x86_64 模拟器；安装包体积因此增大约三倍。Windows 版为 64 位（x64）。</div>
     </details>
   </section>
 
