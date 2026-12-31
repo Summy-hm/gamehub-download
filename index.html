@@ -58,8 +58,8 @@
     display:inline-block;font-size:12.5px;color:var(--ink);background:var(--soft);
     border:1px solid #dcdce0;border-radius:999px;padding:3px 12px;margin-bottom:16px;font-weight:600;
   }
-  h1{font-size:38px;line-height:1.25;margin:0 0 14px;letter-spacing:-.5px}
-  .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0 auto 28px}
+  h1{font-size:33px;line-height:1.25;margin:0 0 12px;letter-spacing:-.5px}
+  .hero p.lead{font-size:15px;color:var(--muted);max-width:640px;margin:0 auto 20px}
   .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
   .btn{
     display:inline-flex;align-items:center;gap:9px;
@@ -71,10 +71,10 @@
   .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
   .btn-ghost:hover{border-color:var(--ink);text-decoration:none}
   .btn .os{font-size:12px;font-weight:500;opacity:.75}
-  .hero-meta{margin-top:18px;font-size:13px;color:var(--muted)}
+  .hero-meta{margin-top:13px;font-size:12px;color:var(--muted)}
 
-  section{padding:30px 0}
-  h2{font-size:23px;margin:0 0 20px;letter-spacing:-.3px}
+  section{padding:20px 0}
+  h2{font-size:20px;margin:0 0 13px;letter-spacing:-.3px}
   .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
   @media(max-width:720px){.cards{grid-template-columns:1fr}h1{font-size:30px}}
   .card{
@@ -87,31 +87,36 @@
     display:flex;align-items:center;justify-content:center;flex:none;
   }
   .os-ico svg{width:24px;height:24px;fill:currentColor}
-  .card h3{margin:0;font-size:19px}
-  .card .sub{font-size:13px;color:var(--muted);margin:2px 0 16px}
-  .card ul{margin:0 0 18px;padding-left:18px;font-size:14px;color:#3f3f46}
-  .card li{margin:6px 0}
+  .card h3{margin:0;font-size:18px}
+  .card .sub{font-size:12px;color:var(--muted);margin:1px 0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card ul{margin:0 0 12px;padding-left:18px;font-size:13.5px;color:#3f3f46}
+  .card li{margin:4px 0}
   .card .download{margin-top:auto}
-  .btn-block{width:100%;justify-content:center}
+  .btn-block{width:100%;justify-content:center;padding:11px 20px;font-size:14.5px}
   .filemeta{
-    margin-top:14px;font-size:12px;color:var(--muted);
-    border-top:1px dashed var(--line);padding-top:12px;
+    margin-top:10px;font-size:11.5px;color:var(--muted);
+    border-top:1px dashed var(--line);padding-top:9px;
   }
-  .filemeta code{
-    display:block;margin-top:6px;font-size:11px;word-break:break-all;
-    background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px 9px;
-    color:#3f3f46;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  .sha-chip{
+    display:flex;align-items:center;gap:6px;width:100%;margin-top:7px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:10.5px;color:var(--muted);text-align:left;cursor:pointer;
+    background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:6px 9px;
+    white-space:nowrap;overflow:hidden;
   }
+  .sha-chip b{color:#3f3f46;font-weight:600;overflow:hidden;text-overflow:ellipsis}
+  .sha-chip .cp{margin-left:auto;flex:none;font-family:inherit;font-size:10px;color:var(--link)}
+  .sha-chip:hover{border-color:var(--ink)}
 
   .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   @media(max-width:720px){.features{grid-template-columns:1fr}}
-  .feat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
-  .feat h4{margin:0 0 6px;font-size:14.5px}
-  .feat p{margin:0;font-size:13px;color:var(--muted);line-height:1.55}
+  .feat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px}
+  .feat h4{margin:0 0 4px;font-size:14px}
+  .feat p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.5}
 
-  .trust{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:8px 26px 20px}
-  .trust ul{margin:10px 0;padding-left:20px;font-size:14px;color:#3f3f46}
-  .trust li{margin:9px 0}
+  .trust{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:6px 22px 14px}
+  .trust ul{margin:8px 0;padding-left:20px;font-size:13.5px;color:#3f3f46}
+  .trust li{margin:7px 0}
   .trust code{background:var(--soft);padding:1px 6px;border-radius:5px;font-size:12.5px;word-break:break-all}
 
   details.faq{
@@ -143,7 +148,8 @@
       <a href="#download">下载</a>
       <a href="#trust">源码与校验</a>
       <a href="#help">安装帮助</a>
-      <a href="https://gitee.com/tot130/oh">源码（Gitee）</a>
+      <a href="https://github.com/Summy-hm/gamehub-download">GitHub</a>
+      <a href="https://gitee.com/tot130/oh">Gitee 源码</a>
     </nav>
   </div>
 </header>
@@ -188,8 +194,10 @@
         <div class="download">
           <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.apk">下载 APK</a>
           <div class="filemeta">
-            大小 21,845,825 字节 · SHA-256
-            <code>fc0a0045777b2130546d7bc6f0e9d1ea389f79107abca9b4a4e461d3b3387e48</code>
+            <span>21,845,825 字节 · 20.8 MB</span>
+            <button type="button" class="sha-chip" data-copy="fc0a0045777b2130546d7bc6f0e9d1ea389f79107abca9b4a4e461d3b3387e48" title="点击复制完整 SHA-256">
+              SHA256 <b>fc0a0045777b…b3387e48</b><span class="cp">复制</span>
+            </button>
           </div>
         </div>
       </div>
@@ -212,8 +220,10 @@
         <div class="download">
           <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v2.11.9/Gamehub_v2.11.9.exe">下载 EXE</a>
           <div class="filemeta">
-            大小 88,210,432 字节 · SHA-256
-            <code>c5011a3e047656a33efa6d5a42e2eb58910fb9a44a6a932f0041f1c5daf82b91</code>
+            <span>88,210,432 字节 · 84.1 MB</span>
+            <button type="button" class="sha-chip" data-copy="c5011a3e047656a33efa6d5a42e2eb58910fb9a44a6a932f0041f1c5daf82b91" title="点击复制完整 SHA-256">
+              SHA256 <b>c5011a3e0476…daf82b91</b><span class="cp">复制</span>
+            </button>
           </div>
         </div>
       </div>
@@ -239,6 +249,9 @@
       <ul>
         <li><b>源码开放：</b>服务端、网页以及 APK/EXE 壳工程源码均在
           <a href="https://gitee.com/tot130/oh">Gitee 仓库 tot130/oh</a>，采用 MIT License；壳源码位于 <code>shell/</code> 目录。</li>
+        <li><b>GitHub：</b>下载页、Release 资产与发布脚本在
+          <a href="https://github.com/Summy-hm/gamehub-download">Summy-hm/gamehub-download</a>
+          （可直接查看本页源码与历史 Release）；完整服务端/壳源码的 GitHub 镜像与 Actions 自动构建正在接通。</li>
         <li><b>完整性校验：</b>每个 Release 附带 <code>SHA256SUMS.txt</code> 与 <code>BUILD-INFO.txt</code>，可对照本页哈希与构建信息；下载后可用 <code>certutil -hashfile Gamehub_v2.11.9.exe SHA256</code>（Windows）或 <code>sha256sum Gamehub_v2.11.9.apk</code> 核对。</li>
         <li><b>自动构建：</b>壳工程提供 GitHub Actions 工作流（<code>.github/workflows/shell-build.yml</code>），可由公开源码复现构建。</li>
         <li><b>代码签名：</b>当前 EXE/APK 尚未使用商业证书签名，Windows SmartScreen 可能提示“未知发布者”，Android 需允许安装未知来源应用；正在申请 SignPath 开源免费签名，签名版本发布后会在本页更新说明。</li>
@@ -287,9 +300,31 @@
     GameHub 本地版 · 版本 v2.11.9 · 本页面为独立下载页，二进制与源码见
     <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v2.11.9">Release 全部文件</a>
     ·
+    <a href="https://github.com/Summy-hm/gamehub-download">GitHub 下载站源码</a>
+    ·
     <a href="https://gitee.com/tot130/oh">Gitee 源码</a>
   </div>
 </footer>
+
+<script>
+  document.querySelectorAll('.sha-chip').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var sha = btn.getAttribute('data-copy') || '';
+      var label = btn.querySelector('.cp');
+      var reset = function () { if (label) { label.textContent = '已复制'; setTimeout(function () { label.textContent = '复制'; }, 1400); } };
+      var fallback = function () {
+        var t = document.createElement('textarea');
+        t.value = sha; t.style.position = 'fixed'; t.style.opacity = '0';
+        document.body.appendChild(t); t.select();
+        try { document.execCommand('copy'); reset(); } catch (e) {}
+        t.remove();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(sha).then(reset).catch(fallback);
+      } else { fallback(); }
+    });
+  });
+</script>
 
 </body>
 </html>
