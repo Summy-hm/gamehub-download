@@ -162,9 +162,9 @@
 
   <section class="hero">
     <div class="mark-lg"><b>G</b><span>Game hub</span></div>
-    <div><span class="badge">Android v3.5.5（code43）完整安装包 · 首次启动热更到 v3.5.6/code44 · arm64-v8a / armeabi-v7a / armeabi</span></div>
+    <div><span class="badge">Android v3.5.5（code43）完整安装包 · 首次启动热更到 v3.5.7/code45 · arm64-v8a / armeabi-v7a / armeabi</span></div>
     <h1>GameHub 本地版<br>自带服务器，装上就能用</h1>
-    <p class="lead">Android 与 Windows 包均内置完整 GameHub 服务端和页面源码，在本机回环地址运行，数据保存在自己的设备上。v3.5.5 完整包覆盖安装后，会通过 Gitee 热更通道更新到 v3.5.6/code44：降低手机端毛玻璃合成卡顿，Pages 提升为顶部主标签并支持在线代码、作品 URL、任意文件/文件夹和公开仓库导入。</p>
+    <p class="lead">Android 与 Windows 包均内置完整 GameHub 服务端和页面源码，在本机回环地址运行，数据保存在自己的设备上。v3.5.5 完整包覆盖安装后，会通过 Gitee 热更通道更新到 v3.5.7/code45：降低手机端毛玻璃合成卡顿，Pages 提升为顶部主标签并支持在线代码、作品 URL、任意文件/文件夹和公开仓库导入。</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.apk">
         下载 Android APK <span class="os">.apk · 40.3 MiB</span>
@@ -187,12 +187,12 @@
           </span>
           <div>
             <h3>Android</h3>
-            <h6 class="sub">Gamehub_v3.5.5.apk · code43 完整包 · 启动热更 v3.5.6</h6>
+            <h6 class="sub">Gamehub_v3.5.5.apk · code43 完整包 · 启动热更 v3.5.7</h6>
           </div>
         </div>
         <ul>
           <li>APK 内置与 Gitee main 同步的 <code>server.js</code>、<code>public/</code> 等运行源码，启动本机 Node 服务后通过 <code>127.0.0.1:3000</code> 访问</li>
-          <li><b>v3.5.6/code44 热更：</b>触屏设备关闭大面积毛玻璃与非必要滚动动画，降低 1280 桌面视口整体缩放后的 GPU 合成压力。</li>
+          <li><b>v3.5.7/code45 热更：</b>触屏设备关闭大面积毛玻璃与非必要滚动动画，降低 1280 桌面视口整体缩放后的 GPU 合成压力。</li>
           <li><b>Pages 顶部主标签：</b>打开后覆盖除主导航外的页面区域，支持在线写代码、导入已发布 GameHub 作品 URL、上传任意文件或整个文件夹、导入公开仓库；没有 <code>index.html</code> 时自动生成文件下载列表。</li>
           <li><b>Pages 持久化：</b>元数据同时写入数据库和 <code>data/pages/&lt;ID&gt;/page.json</code>，重启或杀后台后自动恢复磁盘页面；固定公网地址不因更换默认 GitHub Token 或仓库而改写。</li>
           <li><b>账号统计：</b>按用户 ID、邮箱、手机号和 Gitee/GitHub 身份折叠重复登录记录；管理员可通过用户列表接口核对云端账号明细，不会把反复登录当成新账号。</li>
@@ -236,7 +236,7 @@
           <li>单文件免安装，双击自动启动并打开浏览器</li>
           <li>默认数据在 exe 旁 <code>data/</code> 文件夹，便于备份</li>
           <li>关闭黑色控制台窗口即停止服务器</li>
-          <li>启动时从 Gitee <code>mobile-update/version.json</code> 检查 v3.5.6 热更包并校验 SHA-256；纯页面/服务端修复无需重新下载 EXE。</li>
+          <li>启动时从 Gitee <code>mobile-update/version.json</code> 检查 v3.5.7 热更包并校验 SHA-256；纯页面/服务端修复无需重新下载 EXE。</li>
         </ul>
         <div class="download">
           <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.exe">下载 EXE</a>
@@ -284,7 +284,7 @@
 
     <details class="faq" open>
       <summary>覆盖安装后一打开、首页加载完就闪退或提示“已停止运行”？</summary>
-      <div class="a">请安装 <b>v3.5.5/code43</b> 完整包后覆盖更新，签名与旧版一致、数据保留；启动后会热更到 <b>v3.5.6/code44</b>。该版本会迁移旧版本目录中的 Pages 文件和记录，并内置完整源码启动本机服务；检测到热更新时会显示下载、校验和读取进度。若个别机型仍在 <code>node::Start</code> 原生初始化阶段退出，请用“复制诊断信息”反馈，或在 Termux 的标准 Node 中运行同一套源码。</div>
+      <div class="a">请安装 <b>v3.5.5/code43</b> 完整包后覆盖更新，签名与旧版一致、数据保留；启动后会热更到 <b>v3.5.7/code45</b>。该版本会迁移旧版本目录中的 Pages 文件和记录，并内置完整源码启动本机服务；检测到热更新时会显示下载、校验和读取进度。若个别机型仍在 <code>node::Start</code> 原生初始化阶段退出，请用“复制诊断信息”反馈，或在 Termux 的标准 Node 中运行同一套源码。</div>
     </details>
 
     <details class="faq">
@@ -317,7 +317,7 @@
 
 <footer>
   <div class="wrap">
-    Android v3.5.5/code43 完整包（三 ABI，启动热更 v3.5.6/code44）· Windows v3.5.5/code43 完整包· 二进制与源码见
+    Android v3.5.5/code43 完整包（三 ABI，启动热更 v3.5.7/code45）· Windows v3.5.5/code43 完整包· 二进制与源码见
     <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v3.5.5">Release 全部文件</a>
     ·
     <a href="https://github.com/Summy-hm/gamehub-download">GitHub 下载站源码</a>
