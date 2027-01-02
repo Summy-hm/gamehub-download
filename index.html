@@ -162,18 +162,18 @@
 
   <section class="hero">
     <div class="mark-lg"><b>G</b><span>Game hub</span></div>
-    <div><span class="badge">Android v3.4.9（versionCode 35）· 内置完整源码本地运行 · arm64-v8a</span></div>
+    <div><span class="badge">Android v3.5.5（code43）完整安装包 · 首次启动热更到 v3.5.6/code44 · arm64-v8a / armeabi-v7a / armeabi</span></div>
     <h1>GameHub 本地版<br>自带服务器，装上就能用</h1>
-    <p class="lead">Android 与 Windows 包均内置 GameHub 服务端和页面源码，在本机回环地址运行，数据保存在自己的设备上。v3.4.9 修复覆盖安装/热更后旧版本 Pages 数据迁移，并在本机 Pages 面板提供 Token 填写入口与 GitHub Token 创建指引。</p>
+    <p class="lead">Android 与 Windows 包均内置完整 GameHub 服务端和页面源码，在本机回环地址运行，数据保存在自己的设备上。v3.5.5 完整包覆盖安装后，会通过 Gitee 热更通道更新到 v3.5.6/code44：降低手机端毛玻璃合成卡顿，Pages 提升为顶部主标签并支持在线代码、作品 URL、任意文件/文件夹和公开仓库导入。</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.9/Gamehub_v3.4.9.apk">
+      <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.apk">
         下载 Android APK <span class="os">.apk · 40.3 MiB</span>
       </a>
-      <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.9/Gamehub_v3.4.9.exe">
-        下载 Windows EXE <span class="os">.exe · 84.6 MiB</span>
+      <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.exe">
+        下载 Windows EXE <span class="os">.exe · 84.7 MiB</span>
       </a>
     </div>
-    <div class="hero-meta">Android arm64-v8a · Windows 10/11 64 位 · 本地首次注册即为管理员，无需连接官方站</div>
+    <div class="hero-meta">Android 三 ABI 安装包 · Windows 10/11 64 位 · 本地首次注册即为管理员；云端 Hub 与本机账号数据分别保存</div>
   </section>
 
   <section id="download">
@@ -187,15 +187,19 @@
           </span>
           <div>
             <h3>Android</h3>
-            <h6 class="sub">Gamehub_v3.4.9.apk · code 35 · 本地完整源码</h6>
+            <h6 class="sub">Gamehub_v3.5.5.apk · code43 完整包 · 启动热更 v3.5.6</h6>
           </div>
         </div>
         <ul>
           <li>APK 内置与 Gitee main 同步的 <code>server.js</code>、<code>public/</code> 等运行源码，启动本机 Node 服务后通过 <code>127.0.0.1:3000</code> 访问</li>
+          <li><b>v3.5.6/code44 热更：</b>触屏设备关闭大面积毛玻璃与非必要滚动动画，降低 1280 桌面视口整体缩放后的 GPU 合成压力。</li>
+          <li><b>Pages 顶部主标签：</b>打开后覆盖除主导航外的页面区域，支持在线写代码、导入已发布 GameHub 作品 URL、上传任意文件或整个文件夹、导入公开仓库；没有 <code>index.html</code> 时自动生成文件下载列表。</li>
+          <li><b>Pages 持久化：</b>元数据同时写入数据库和 <code>data/pages/&lt;ID&gt;/page.json</code>，重启或杀后台后自动恢复磁盘页面；固定公网地址不因更换默认 GitHub Token 或仓库而改写。</li>
+          <li><b>账号统计：</b>按用户 ID、邮箱、手机号和 Gitee/GitHub 身份折叠重复登录记录；管理员可通过用户列表接口核对云端账号明细，不会把反复登录当成新账号。</li>
           <li>账号、作品、上传文件与 Pages 数据保存在应用私有数据目录；帽子云线上端已暂停，本机功能不依赖该页面继续运行</li>
-          <li>当前安装包提供 <code>arm64-v8a</code> 原生运行时，适用于华为 FOA-AL00 等近年 64 位 ARM 手机；32 位或 x86 模拟器需另行构建对应 ABI</li>
-          <li>v3.4.9：启动时自动查找并合并旧版本目录中的 <code>data/pages</code>、Pages 数据库记录、上传文件和 Token 配置，避免覆盖安装或热更后页面列表消失</li>
-          <li>v3.4.9：从 APK/EXE 本机回环地址打开时可直接配置 Pages Token，并提供 GitHub 细粒度 Token 创建步骤；旧版本地 Token 会加密迁移，不需要重新粘贴</li>
+          <li>当前安装包包含 <code>arm64-v8a</code>、<code>armeabi-v7a</code>、<code>armeabi</code>，适用于华为 FOA-AL00 等 ARM 真机；x86 模拟器需另行构建对应 ABI</li>
+          <li>v3.5.5：启动时自动查找并合并旧版本目录中的 <code>data/pages</code>、Pages 数据库记录、上传文件和 Token 配置，避免覆盖安装或热更后页面列表消失</li>
+          <li>v3.5.5：从 APK/EXE 本机回环地址打开时可直接配置 Pages Token，并提供 GitHub 细粒度 Token 创建步骤；旧版本地 Token 会加密迁移，不需要重新粘贴</li>
           <li>v3.4.8：Pages 列表分开提供“本机打开/复制本机”和“公网打开/复制公网”；未配置 Token 或 GitHub 发布失败时可直接重试，不再把 <code>127.0.0.1</code> 本机链接误认为公网链接</li>
           <li>v3.4.8：GitHub Token 不打进 APK/EXE/热更包，查询接口不回显 Token；保存时使用 AES-256-GCM 和应用私有目录中的本机密钥加密，GitHub 请求通过 HTTPS 发送</li>
           <li>v3.4.7：Pages 发布后同步提交到 GitHub 仓库 <code>gamehubplay</code>，固定地址为 <code>https://summy-hm.github.io/gamehubplay/pages/&lt;ID&gt;/</code>；启动时会补发布尚未上传的本机 Pages</li>
@@ -208,11 +212,11 @@
           <li>保留安全模式、启动日志与诊断复制；个别机型若存在 nodejs-mobile 原生兼容问题，可用 Termux 包运行同一套源码</li>
         </ul>
         <div class="download">
-          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.9/Gamehub_v3.4.9.apk">下载 APK</a>
+          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.apk">下载 APK</a>
           <div class="filemeta">
-            <span>42,286,433 字节 · 40.3 MiB · versionCode 35</span>
-            <button type="button" class="sha-chip" data-copy="534abb97178112ed8d35257d6689c4722cf32b497ba7da807f31b0d7c35a8aa5" title="点击复制完整 SHA-256">
-              SHA256 <b>534abb97…35a8aa5</b><span class="cp">复制</span>
+            <span>42,299,973 字节 · 40.3 MiB · versionCode 43</span>
+            <button type="button" class="sha-chip" data-copy="e2ea839110cbd57a87b66387c6febfb6cda578804546f0112f0c36264cc2004a" title="点击复制完整 SHA-256">
+              SHA256 <b>e2ea8391…c2004a</b><span class="cp">复制</span>
             </button>
           </div>
         </div>
@@ -225,20 +229,21 @@
           </span>
           <div>
             <h3>Windows</h3>
-            <h6 class="sub">Gamehub_v3.4.9.exe · 内置服务端 3.4.9</h6>
+            <h6 class="sub">Gamehub_v3.5.5.exe · 内置服务端 3.4.9</h6>
           </div>
         </div>
         <ul>
           <li>单文件免安装，双击自动启动并打开浏览器</li>
           <li>默认数据在 exe 旁 <code>data/</code> 文件夹，便于备份</li>
           <li>关闭黑色控制台窗口即停止服务器</li>
+          <li>启动时从 Gitee <code>mobile-update/version.json</code> 检查 v3.5.6 热更包并校验 SHA-256；纯页面/服务端修复无需重新下载 EXE。</li>
         </ul>
         <div class="download">
-          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.9/Gamehub_v3.4.9.exe">下载 EXE</a>
+          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.exe">下载 EXE</a>
           <div class="filemeta">
-            <span>88,751,104 字节 · 84.6 MiB · Node SEA 运行时</span>
-            <button type="button" class="sha-chip" data-copy="f20aaf042558fa6f367fbb7ebce5fac2c338bad8d8cb3b9b5a35b7c8ade897c8" title="点击复制完整 SHA-256">
-              SHA256 <b>f20aaf04…de897c8</b><span class="cp">复制</span>
+            <span>88,813,056 字节 · 84.7 MiB · Node SEA 运行时</span>
+            <button type="button" class="sha-chip" data-copy="9637819501ba9a86feeec3ae1ea92981366b17ccaa8374a80a25a3109a857cca" title="点击复制完整 SHA-256">
+              SHA256 <b>96378195…a857cca</b><span class="cp">复制</span>
             </button>
           </div>
         </div>
@@ -254,7 +259,7 @@
       <div class="feat"><h4>离线可用</h4><p>Android、Windows 与 Termux 本地版都在本机回环运行；跳过可选更新检查后，断网也能打开自己的游戏库。</p></div>
       <div class="feat"><h4>局域网访问</h4><p>手机、平板连同一 Wi-Fi，可用控制台显示的局域网地址访问。</p></div>
       <div class="feat"><h4>可备份迁移</h4><p>账号、上传文件与存档都在 data 目录，复制该目录即可备份。</p></div>
-      <div class="feat"><h4>Pages 部署</h4><p>在“我的 → Pages”上传网页文件夹，本机保留 <code>/pages/ID/</code> 直链；管理员配置一次 GitHub Token 后发布到固定地址 <code>/gamehubplay/pages/ID/</code>，不依赖帽子云余额。</p></div>
+      <div class="feat"><h4>Pages 部署</h4><p>顶部“Pages”支持在线代码、作品 URL、任意文件/文件夹和公开仓库导入，本机保留 <code>/pages/ID/</code> 直链；配置 GitHub Token 后发布到固定地址 <code>/gamehubplay/pages/ID/</code>。</p></div>
       <div class="feat"><h4>热更新</h4><p>服务端与网页修复通过启动时热更下发，通常无需重新下载安装包；原生壳修复则需安装新版 APK。</p></div>
     </div>
   </section>
@@ -268,7 +273,7 @@
         <li><b>GitHub：</b>下载页、Release 资产与发布脚本在
           <a href="https://github.com/Summy-hm/gamehub-download">Summy-hm/gamehub-download</a>
           （可直接查看本页源码与历史 Release）；完整服务端/壳源码的 GitHub 镜像与 Actions 自动构建正在接通。</li>
-        <li><b>完整性校验：</b>每个 Release 附带 <code>SHA256SUMS-v3.4.9.txt</code> 与 <code>BUILD-INFO-v3.4.9.txt</code>，可对照本页哈希与构建信息；下载后可用 <code>certutil -hashfile Gamehub_v3.4.9.apk SHA256</code>（Windows）或 <code>sha256sum Gamehub_v3.4.9.apk</code> 核对。</li>
+        <li><b>完整性校验：</b>每个 Release 附带 <code>SHA256SUMS-v3.5.5.txt</code> 与 <code>BUILD-INFO-v3.5.5.txt</code>，可对照本页哈希与构建信息；下载后可用 <code>certutil -hashfile Gamehub_v3.5.5.apk SHA256</code>（Windows）或 <code>sha256sum Gamehub_v3.5.5.apk</code> 核对。</li>
         <li><b>自动构建：</b>壳工程提供 GitHub Actions 工作流（<code>.github/workflows/shell-build.yml</code>），可由公开源码复现构建。</li>
       </ul>
     </div>
@@ -279,7 +284,7 @@
 
     <details class="faq" open>
       <summary>覆盖安装后一打开、首页加载完就闪退或提示“已停止运行”？</summary>
-      <div class="a">请安装 <b>v3.4.9（versionCode 35）</b> 后覆盖更新，签名与旧版一致、数据保留。该版本会迁移旧版本目录中的 Pages 文件和记录，并内置完整源码启动本机服务；检测到热更新时会显示下载、校验和读取进度。若个别机型仍在 <code>node::Start</code> 原生初始化阶段退出，请用“复制诊断信息”反馈，或在 Termux 的标准 Node 中运行同一套源码。</div>
+      <div class="a">请安装 <b>v3.5.5/code43</b> 完整包后覆盖更新，签名与旧版一致、数据保留；启动后会热更到 <b>v3.5.6/code44</b>。该版本会迁移旧版本目录中的 Pages 文件和记录，并内置完整源码启动本机服务；检测到热更新时会显示下载、校验和读取进度。若个别机型仍在 <code>node::Start</code> 原生初始化阶段退出，请用“复制诊断信息”反馈，或在 Termux 的标准 Node 中运行同一套源码。</div>
     </details>
 
     <details class="faq">
@@ -289,7 +294,7 @@
 
     <details class="faq">
       <summary>Pages 部署的链接别人能访问吗？</summary>
-      <div class="a">Pages 文件保存在运行服务的 <code>data/pages/&lt;ID&gt;/</code> 目录，本机可通过 <code>/pages/&lt;ID&gt;/</code> 打开（旧 <code>/gameplay/...</code> 链接仍兼容）。<code>127.0.0.1</code> 链接只代表手机本机；在“我的 → Pages”填写 GitHub Token 并发布成功后，才会显示 <code>https://summy-hm.github.io/gamehubplay/pages/&lt;ID&gt;/</code> 公网链接。Token 会加密保存在应用私有数据目录且不会回显。依赖本机 <code>/api/</code>、数据库或上传文件接口的动态页面不能仅靠 GitHub Pages 运行，仍需本机服务、局域网或其他服务器。</div>
+      <div class="a">Pages 文件保存在运行服务的 <code>data/pages/&lt;ID&gt;/</code> 目录，本机可通过 <code>/pages/&lt;ID&gt;/</code> 打开（旧 <code>/gameplay/...</code> 链接仍兼容）。<code>127.0.0.1</code> 链接只代表手机本机；在顶部“Pages”中填写 GitHub Token 并发布成功后，才会显示 <code>https://summy-hm.github.io/gamehubplay/pages/&lt;ID&gt;/</code> 公网链接。Token 会加密保存在应用私有数据目录且不会回显。依赖本机 <code>/api/</code>、数据库或上传文件接口的动态页面不能仅靠 GitHub Pages 运行，仍需本机服务、局域网或其他服务器。</div>
     </details>
 
     <details class="faq">
@@ -312,8 +317,8 @@
 
 <footer>
   <div class="wrap">
-    Android v3.4.9（versionCode 35，arm64-v8a，内置源码本地运行）· Windows v3.4.9（内置服务端）· 二进制与源码见
-    <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v3.4.9">Release 全部文件</a>
+    Android v3.5.5/code43 完整包（三 ABI，启动热更 v3.5.6/code44）· Windows v3.5.5/code43 完整包· 二进制与源码见
+    <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v3.5.5">Release 全部文件</a>
     ·
     <a href="https://github.com/Summy-hm/gamehub-download">GitHub 下载站源码</a>
     ·
