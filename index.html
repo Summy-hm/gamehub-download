@@ -162,15 +162,15 @@
 
   <section class="hero">
     <div class="mark-lg"><b>G</b><span>Game hub</span></div>
-    <div><span class="badge">Android v3.4.3（versionCode 29）· 内置完整源码本地运行 · arm64-v8a</span></div>
+    <div><span class="badge">Android v3.4.4（versionCode 30）· 内置完整源码本地运行 · arm64-v8a</span></div>
     <h1>GameHub 本地版<br>自带服务器，装上就能用</h1>
-    <p class="lead">Android 与 Windows 包均内置 GameHub 服务端和页面源码，在本机回环地址运行，数据保存在自己的设备上。v3.4.3 修复热更清单停留在旧版本、更新包遗漏 <code>public/jsqr.js</code> 等静态资源导致“检查不到新版本/新版本不渲染”的问题，并新增 APK、EXE、本机 Node 与公网网页端之间的多端 data 同步配置；手机号、邮箱、一次性二维码、扫一扫和扫码登录能力继续保留。</p>
+    <p class="lead">Android 与 Windows 包均内置 GameHub 服务端和页面源码，在本机回环地址运行，数据保存在自己的设备上。v3.4.4 继续修复热更检查与渲染链路，新增读取 data 后短防抖触发多端同步、上传成功后隐藏上传按钮、扫码前显式申请摄像头权限、登录/注册页扫码授权，以及二维码/Pages 临时链接优先使用公网 Hub 基址；手机号、邮箱、一次性二维码、扫一扫和标准扫码登录能力继续保留。</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.3/Gamehub_v3.4.3.apk">
-        下载 Android APK <span class="os">.apk · 40.3 MiB</span>
+      <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.4/Gamehub_v3.4.4.apk">
+        下载 Android APK <span class="os">.apk · 40.4 MiB</span>
       </a>
-      <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.3/Gamehub_v3.4.3.exe">
-        下载 Windows EXE <span class="os">.exe · 84.2 MiB</span>
+      <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.4/Gamehub_v3.4.4.exe">
+        下载 Windows EXE <span class="os">.exe · 84.3 MiB</span>
       </a>
     </div>
     <div class="hero-meta">Android arm64-v8a · Windows 10/11 64 位 · 本地首次注册即为管理员，无需连接官方站</div>
@@ -187,27 +187,27 @@
           </span>
           <div>
             <h3>Android</h3>
-            <h6 class="sub">Gamehub_v3.4.3.apk · code 29 · 本地完整源码</h6>
+            <h6 class="sub">Gamehub_v3.4.4.apk · code 30 · 本地完整源码</h6>
           </div>
         </div>
         <ul>
           <li>APK 内置与 Gitee main 同步的 <code>server.js</code>、<code>public/</code> 等运行源码，启动本机 Node 服务后通过 <code>127.0.0.1:3000</code> 访问</li>
           <li>账号、作品、上传文件与 Pages 数据保存在应用私有数据目录，不依赖帽子云页面</li>
           <li>当前安装包提供 <code>arm64-v8a</code> 原生运行时，适用于华为 FOA-AL00 等近年 64 位 ARM 手机；32 位或 x86 模拟器需另行构建对应 ABI</li>
-          <li>v3.4.3：热更清单升到 3.4.3，更新包递归包含完整 <code>public/</code>，修复旧 APK 检查不到新版本、下载后缺少扫码脚本而页面不渲染的问题</li>
+          <li>v3.4.4：读取 data 后短防抖触发多端同步；上传校验成功后隐藏上传按钮，内容变脏时可重新上传；扫码前先由用户点击申请摄像头权限；登录/注册页可扫一次性登录授权码；二维码与 Pages 临时地址优先使用公网 Hub 基址</li>
           <li>管理员可在“账号与安全 → 多端数据同步”填写同一个公网 Hub 地址和同步令牌，让 APK、EXE、本机 Node 与网页端合并用户、作品、Pages、组织、PR、设置和上传文件</li>
           <li>继续保留“我的二维码 / ID”和“扫一扫”：支持用户资料码、扫码登录、相册图片识别，以及 QQ、支付宝等外部链接跳转</li>
-          <li>个人二维码被扫描后立即失效；刷新二维码需要密码、密码恢复代码或邮箱验证码，避免二维码被长期复用</li>
+          <li>个人资料二维码被扫描后立即失效；刷新二维码需要密码、密码恢复代码或邮箱验证码。登录授权码与资料码分离，有效期 2 分钟且只能兑换一次</li>
           <li>微信入口已下线；手机号验证码、邮箱验证和账密功能保留，短信服务商参数由管理员在后台配置，验证码不会在接口或页面明文回显</li>
-          <li>启动加载页保留，发现热更新时显示下载、校验和读取进度；Android 扫码相机权限可拒绝并改用图片识别</li>
+          <li>启动加载页保留，发现热更新时显示下载、校验和读取进度；扫码前通过 Android 原生权限弹窗申请相机权限；被拒后可一键进入系统应用设置，也可改用相册/拍照识别</li>
           <li>保留安全模式、启动日志与诊断复制；个别机型若存在 nodejs-mobile 原生兼容问题，可用 Termux 包运行同一套源码</li>
         </ul>
         <div class="download">
-          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.3/Gamehub_v3.4.3.apk">下载 APK</a>
+          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.4/Gamehub_v3.4.4.apk">下载 APK</a>
           <div class="filemeta">
-            <span>42,269,901 字节 · 40.3 MiB · versionCode 29</span>
-            <button type="button" class="sha-chip" data-copy="72626a3fb5078e618508a744d6d8e83f0b175a00cb0dd530f293095f7834075f" title="点击复制完整 SHA-256">
-              SHA256 <b>72626a3f…f7834075</b><span class="cp">复制</span>
+            <span>42,368,658 字节 · 40.4 MiB · versionCode 30</span>
+            <button type="button" class="sha-chip" data-copy="ba7f3b62e78b5a66770c8c77b40cc2f5b273b8371c14929b4389052791809c53" title="点击复制完整 SHA-256">
+              SHA256 <b>ba7f3b62…91809c53</b><span class="cp">复制</span>
             </button>
           </div>
         </div>
@@ -220,7 +220,7 @@
           </span>
           <div>
             <h3>Windows</h3>
-            <h6 class="sub">Gamehub_v3.4.3.exe · 内置服务端 3.4.3</h6>
+            <h6 class="sub">Gamehub_v3.4.4.exe · 内置服务端 3.4.4</h6>
           </div>
         </div>
         <ul>
@@ -229,11 +229,11 @@
           <li>关闭黑色控制台窗口即停止服务器</li>
         </ul>
         <div class="download">
-          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.3/Gamehub_v3.4.3.exe">下载 EXE</a>
+          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.4.4/Gamehub_v3.4.4.exe">下载 EXE</a>
           <div class="filemeta">
-            <span>88,344,064 字节 · 84.2 MiB · Node SEA 运行时</span>
-            <button type="button" class="sha-chip" data-copy="bd7545ed627a990bc30a650c945e5a54b0731572a094f2bf4ad0a65b066c6ac6" title="点击复制完整 SHA-256">
-              SHA256 <b>bd7545ed…b066c6ac</b><span class="cp">复制</span>
+            <span>88,366,592 字节 · 84.3 MiB · Node SEA 运行时</span>
+            <button type="button" class="sha-chip" data-copy="3603df6af00aca44ebb4d4375efa560f3686eac1c80a300ffb064595ea80c03a" title="点击复制完整 SHA-256">
+              SHA256 <b>3603df6a…ea80c03a</b><span class="cp">复制</span>
             </button>
           </div>
         </div>
@@ -263,7 +263,7 @@
         <li><b>GitHub：</b>下载页、Release 资产与发布脚本在
           <a href="https://github.com/Summy-hm/gamehub-download">Summy-hm/gamehub-download</a>
           （可直接查看本页源码与历史 Release）；完整服务端/壳源码的 GitHub 镜像与 Actions 自动构建正在接通。</li>
-        <li><b>完整性校验：</b>每个 Release 附带 <code>SHA256SUMS-v3.4.3.txt</code> 与 <code>BUILD-INFO-v3.4.3.txt</code>，可对照本页哈希与构建信息；下载后可用 <code>certutil -hashfile Gamehub_v3.4.3.apk SHA256</code>（Windows）或 <code>sha256sum Gamehub_v3.4.3.apk</code> 核对。</li>
+        <li><b>完整性校验：</b>每个 Release 附带 <code>SHA256SUMS-v3.4.4.txt</code> 与 <code>BUILD-INFO-v3.4.4.txt</code>，可对照本页哈希与构建信息；下载后可用 <code>certutil -hashfile Gamehub_v3.4.4.apk SHA256</code>（Windows）或 <code>sha256sum Gamehub_v3.4.4.apk</code> 核对。</li>
         <li><b>自动构建：</b>壳工程提供 GitHub Actions 工作流（<code>.github/workflows/shell-build.yml</code>），可由公开源码复现构建。</li>
       </ul>
     </div>
@@ -274,7 +274,7 @@
 
     <details class="faq" open>
       <summary>覆盖安装后一打开、首页加载完就闪退或提示“已停止运行”？</summary>
-      <div class="a">请安装 <b>v3.4.3（versionCode 29）</b> 后覆盖更新，签名与旧版一致、数据保留。该版本内置完整源码并启动本机服务，启动加载页会保留到页面读取完成；检测到热更新时会显示下载、校验和读取进度。若个别机型仍在 <code>node::Start</code> 原生初始化阶段退出，请用“复制诊断信息”反馈，或在 Termux 的标准 Node 中运行同一套源码。</div>
+      <div class="a">请安装 <b>v3.4.4（versionCode 30）</b> 后覆盖更新，签名与旧版一致、数据保留。该版本内置完整源码并启动本机服务，启动加载页会保留到页面读取完成；检测到热更新时会显示下载、校验和读取进度。若个别机型仍在 <code>node::Start</code> 原生初始化阶段退出，请用“复制诊断信息”反馈，或在 Termux 的标准 Node 中运行同一套源码。</div>
     </details>
 
     <details class="faq">
@@ -307,8 +307,8 @@
 
 <footer>
   <div class="wrap">
-    Android v3.4.3（versionCode 29，arm64-v8a，内置源码本地运行）· Windows v3.4.3（内置服务端）· 二进制与源码见
-    <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v3.4.3">Release 全部文件</a>
+    Android v3.4.4（versionCode 30，arm64-v8a，内置源码本地运行）· Windows v3.4.4（内置服务端）· 二进制与源码见
+    <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v3.4.4">Release 全部文件</a>
     ·
     <a href="https://github.com/Summy-hm/gamehub-download">GitHub 下载站源码</a>
     ·
