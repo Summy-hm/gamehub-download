@@ -162,14 +162,14 @@
 
   <section class="hero">
     <div class="mark-lg"><b>G</b><span>Game hub</span></div>
-    <div><span class="badge">Android v3.5.5（code43）完整安装包 · 首次启动热更到 v3.5.8/code46 · arm64-v8a / armeabi-v7a / armeabi</span></div>
+    <div><span class="badge">Android v3.6.1（code48）完整安装包 · 内置最新服务端/页面 · 启动热更 v3.6.1 · arm64-v8a</span></div>
     <h1>GameHub 本地版<br>自带服务器，装上就能用</h1>
-    <p class="lead">Android 与 Windows 包均内置完整 GameHub 服务端和页面源码，在本机回环地址运行，数据保存在自己的设备上。v3.5.5 完整包覆盖安装后，会通过 Gitee 热更通道更新到 v3.5.8/code46：降低手机端毛玻璃合成卡顿，Pages 提升为顶部主标签并支持在线代码、作品 URL、任意文件/文件夹和公开仓库导入。</p>
+    <p class="lead">Android 与 Windows 包均内置完整 GameHub 服务端和页面源码，在本机回环地址运行，数据保存在自己的设备上。v3.6.1/code48 改用手机响应式视口并恢复 WebView 硬件合成，修复桌面宽度整体缩小、长滚动和软件渲染造成的卡顿；设备管理与多端同步仅管理员可配置。</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.apk">
+      <a class="btn btn-primary" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.6.1/Gamehub_v3.6.1.apk">
         下载 Android APK <span class="os">.apk · 40.3 MiB</span>
       </a>
-      <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.exe">
+      <a class="btn btn-ghost" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.6.1/Gamehub_v3.6.1.exe">
         下载 Windows EXE <span class="os">.exe · 84.7 MiB</span>
       </a>
     </div>
@@ -187,12 +187,12 @@
           </span>
           <div>
             <h3>Android</h3>
-            <h6 class="sub">Gamehub_v3.5.5.apk · code43 完整包 · 启动热更 v3.5.8</h6>
+            <h6 class="sub">Gamehub_v3.6.1.apk · code48 完整包 · 内置 v3.6.1</h6>
           </div>
         </div>
         <ul>
           <li>APK 内置与 Gitee main 同步的 <code>server.js</code>、<code>public/</code> 等运行源码，启动本机 Node 服务后通过 <code>127.0.0.1:3000</code> 访问</li>
-          <li><b>v3.5.8/code46 热更：</b>触屏设备关闭大面积毛玻璃与非必要滚动动画，降低 1280 桌面视口整体缩放后的 GPU 合成压力。</li>
+          <li><b>v3.6.1/code48 性能修复：</b>前端改为 <code>width=device-width</code> 响应式布局，不再把 1280 桌面页整体缩小；Android 恢复硬件加速，移除整页软件合成，并压缩手机端顶栏、表单、Pages 标签和弹窗布局。</li>
           <li><b>Pages 顶部主标签：</b>打开后覆盖除主导航外的页面区域，支持在线写代码、导入已发布 GameHub 作品 URL、上传任意文件或整个文件夹、导入公开仓库；没有 <code>index.html</code> 时自动生成文件下载列表。</li>
           <li><b>Pages 持久化：</b>元数据同时写入数据库和 <code>data/pages/&lt;ID&gt;/page.json</code>，重启或杀后台后自动恢复磁盘页面；固定公网地址不因更换默认 GitHub Token 或仓库而改写。</li>
           <li><b>账号统计：</b>按用户 ID、邮箱、手机号和 Gitee/GitHub 身份折叠重复登录记录；管理员可通过用户列表接口核对云端账号明细，不会把反复登录当成新账号。</li>
@@ -212,11 +212,11 @@
           <li>保留安全模式、启动日志与诊断复制；个别机型若存在 nodejs-mobile 原生兼容问题，可用 Termux 包运行同一套源码</li>
         </ul>
         <div class="download">
-          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.apk">下载 APK</a>
+          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.6.1/Gamehub_v3.6.1.apk">下载 APK</a>
           <div class="filemeta">
-            <span>42,299,973 字节 · 40.3 MiB · versionCode 43</span>
-            <button type="button" class="sha-chip" data-copy="e2ea839110cbd57a87b66387c6febfb6cda578804546f0112f0c36264cc2004a" title="点击复制完整 SHA-256">
-              SHA256 <b>e2ea8391…c2004a</b><span class="cp">复制</span>
+            <span>42,304,437 字节 · 40.3 MiB · versionCode 48</span>
+            <button type="button" class="sha-chip" data-copy="cb05c5fb2691f9969e82bffd977dc602c2aefbee6d656f0bc1e762fec9444639" title="点击复制完整 SHA-256">
+              SHA256 <b>cb05c5fb…444639</b><span class="cp">复制</span>
             </button>
           </div>
         </div>
@@ -229,21 +229,21 @@
           </span>
           <div>
             <h3>Windows</h3>
-            <h6 class="sub">Gamehub_v3.5.5.exe · 内置服务端 3.4.9</h6>
+            <h6 class="sub">Gamehub_v3.6.1.exe · 内置服务端 v3.6.1</h6>
           </div>
         </div>
         <ul>
           <li>单文件免安装，双击自动启动并打开浏览器</li>
           <li>默认数据在 exe 旁 <code>data/</code> 文件夹，便于备份</li>
           <li>关闭黑色控制台窗口即停止服务器</li>
-          <li>启动时从 Gitee <code>mobile-update/version.json</code> 检查 v3.5.8 热更包并校验 SHA-256；纯页面/服务端修复无需重新下载 EXE。</li>
+          <li>启动时从 Gitee <code>mobile-update/version.json</code> 检查 v3.6.1 热更包并校验 SHA-256；纯页面/服务端修复无需重新下载 EXE。</li>
         </ul>
         <div class="download">
-          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.5.5/Gamehub_v3.5.5.exe">下载 EXE</a>
+          <a class="btn btn-primary btn-block" href="https://github.com/Summy-hm/gamehub-download/releases/download/v3.6.1/Gamehub_v3.6.1.exe">下载 EXE</a>
           <div class="filemeta">
-            <span>88,813,056 字节 · 84.7 MiB · Node SEA 运行时</span>
-            <button type="button" class="sha-chip" data-copy="9637819501ba9a86feeec3ae1ea92981366b17ccaa8374a80a25a3109a857cca" title="点击复制完整 SHA-256">
-              SHA256 <b>96378195…a857cca</b><span class="cp">复制</span>
+            <span>88,829,440 字节 · 84.7 MiB · Node SEA 运行时</span>
+            <button type="button" class="sha-chip" data-copy="8e9afccd20db62b6f620d3f40882808b4a3a7d319b2128733454d704de9751b1" title="点击复制完整 SHA-256">
+              SHA256 <b>8e9afccd…de9751b1</b><span class="cp">复制</span>
             </button>
           </div>
         </div>
@@ -273,7 +273,7 @@
         <li><b>GitHub：</b>下载页、Release 资产与发布脚本在
           <a href="https://github.com/Summy-hm/gamehub-download">Summy-hm/gamehub-download</a>
           （可直接查看本页源码与历史 Release）；完整服务端/壳源码的 GitHub 镜像与 Actions 自动构建正在接通。</li>
-        <li><b>完整性校验：</b>每个 Release 附带 <code>SHA256SUMS-v3.5.5.txt</code> 与 <code>BUILD-INFO-v3.5.5.txt</code>，可对照本页哈希与构建信息；下载后可用 <code>certutil -hashfile Gamehub_v3.5.5.apk SHA256</code>（Windows）或 <code>sha256sum Gamehub_v3.5.5.apk</code> 核对。</li>
+        <li><b>完整性校验：</b>每个 Release 附带 <code>SHA256SUMS-v3.6.1.txt</code> 与 <code>BUILD-INFO-v3.6.1.txt</code>，可对照本页哈希与构建信息；下载后可用 <code>certutil -hashfile Gamehub_v3.6.1.apk SHA256</code>（Windows）或 <code>sha256sum Gamehub_v3.6.1.apk</code> 核对。</li>
         <li><b>自动构建：</b>壳工程提供 GitHub Actions 工作流（<code>.github/workflows/shell-build.yml</code>），可由公开源码复现构建。</li>
       </ul>
     </div>
@@ -284,7 +284,7 @@
 
     <details class="faq" open>
       <summary>覆盖安装后一打开、首页加载完就闪退或提示“已停止运行”？</summary>
-      <div class="a">请安装 <b>v3.5.8/code46</b> 完整包后覆盖更新，签名与旧版一致、数据保留；启动后会热更到 <b>v3.5.8/code46</b>。该版本会迁移旧版本目录中的 Pages 文件和记录，并内置完整源码启动本机服务；检测到热更新时会显示下载、校验和读取进度。若个别机型仍在 <code>node::Start</code> 原生初始化阶段退出，请用“复制诊断信息”反馈，或在 Termux 的标准 Node 中运行同一套源码。</div>
+      <div class="a">请安装 <b>v3.6.1/code48</b> 完整包后覆盖更新，签名与旧版一致、数据保留；该版本已切换为手机响应式布局并恢复 WebView 硬件合成。若覆盖后仍异常，请复制诊断信息反馈，或在 Termux 的标准 Node 中运行同一套源码。</div>
     </details>
 
     <details class="faq">
@@ -317,8 +317,8 @@
 
 <footer>
   <div class="wrap">
-    Android v3.5.8/code46 完整包（三 ABI，启动热更 v3.5.8/code46）· Windows v3.5.8/code46 完整包· 二进制与源码见
-    <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v3.5.5">Release 全部文件</a>
+    Android v3.6.1/code48 完整包（arm64-v8a）· Windows v3.6.1/code48 完整包· 二进制与源码见
+    <a href="https://github.com/Summy-hm/gamehub-download/releases/tag/v3.6.1">Release 全部文件</a>
     ·
     <a href="https://github.com/Summy-hm/gamehub-download">GitHub 下载站源码</a>
     ·
